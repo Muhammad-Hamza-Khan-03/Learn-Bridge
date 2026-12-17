@@ -1,6 +1,6 @@
 # Learn-Bridge
 
-Learn-Bridge is a web application built using the MERN (MongoDB, Express, React, Node.js) stack. It is designed to enhance education by providing features such as session chats, one-on-one meetings, course selection, and tutor choices. The platform connects students and tutors, enabling seamless learning experiences.
+MERN learning-platform project for tutor discovery, course selection and session scheduling. The repository describes chat and video features; document their actual service and test path before describing them as live integrations.
 
 ## Important Features
 
