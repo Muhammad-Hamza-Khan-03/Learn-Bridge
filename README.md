@@ -1,6 +1,6 @@
 # Learn-Bridge
 
-MERN learning-platform project for tutor discovery, course selection and session scheduling. The repository describes chat and video features; document their actual service and test path before describing them as live integrations.
+MERN learning-platform project for tutor discovery, course selection and session scheduling. Chat and video are described in the repository; this page does not claim a live deployment.
 
 ## Important Features
 
