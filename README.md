@@ -20,6 +20,10 @@ MERN learning-platform project for tutor discovery, course selection and session
 - **Authentication**: JWT (JSON Web Tokens)
 - **Real-time Communication**: Socket.IO
 
+## Stack and API
+
+The MERN stack connects MongoDB, Express, React and Node.js in one learning platform. API development covers authentication, users, sessions, courses, reviews and messaging; the frontend and API run as separate development processes.
+
 ## Prerequisites
 
 Before setting up the project, ensure you have the following installed:
